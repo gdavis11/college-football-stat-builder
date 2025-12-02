@@ -4,14 +4,13 @@
 
 ## Project Overview
 
-With the College Football Playoffs on the horizon, there is much discussion over which teams deserve a chance to win the national title. This Stat Tracker allows the user to pull data directly from ESPN and build his/her own statistical datapoints to determine which teams belong in the playoff picture.
+With the College Football Playoffs on the horizon, there is much discussion over which teams deserve a chance to win the national title. This Stat Tracker allows the user to pull data directly from ESPN and build the statistical metrics that he/she thinks matter the most.  The Stat Tracker then ranks playoff-caliber teams by these statistics to determine which teams belong in the playoff picture.
 
 ## Features
 
-- [Feature 1: Core functionality]
-- [Feature 2: Another key feature]
-- [Feature 3: Additional feature]
-- [Feature 4: Bonus feature if time permits]
+- Build your own statistical metrics
+- Rank teams by your preferred statistics
+- Store and reuse your metrics along with provided metrics
 
 ## Installation
 
