@@ -1,4 +1,4 @@
-# College Football Stat Tracker
+# College Football Stat Builder
 
 [One-sentence description of what your project does]
 
