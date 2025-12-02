@@ -1,6 +1,6 @@
 # College Football Stat Builder
 
-[One-sentence description of what your project does]
+Generate comprehensive team rankings based on user-specified criteria to decide which college football teams deserve a spot in the playoffs.
 
 ## Project Overview
 
@@ -8,9 +8,11 @@ With the College Football Playoffs on the horizon, there is much discussion over
 
 ## Features
 
+- Draw data directly from ESPN
 - Build your own statistical metrics
 - Rank teams by your preferred statistics
-- Store and reuse your metrics along with provided metrics
+- Store your metrics as reusable metrics
+- Draw upon provided metrics
 
 ## Installation
 
