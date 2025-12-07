@@ -33,13 +33,13 @@ total_yds_pg_name = data["results"]["stats"]["categories"][0]["stats"][17]["disp
 total_yds_pg = data["results"]["stats"]["categories"][0]["stats"][17]["value"]
 print(f"{total_yds_pg_name}: {total_yds_pg}")
 
-total_pts_pg_name = data["results"]["stats"]["categories"][0]["stats"][18]["displayName"]
-total_pts_pg = data["results"]["stats"]["categories"][0]["stats"][18]["value"]
-print(f"{total_pts_pg_name}: {total_pts_pg}")
-
 total_pts_name = data["results"]["stats"]["categories"][0]["stats"][19]["displayName"]
 total_pts = data["results"]["stats"]["categories"][0]["stats"][19]["value"]
 print(f"{total_pts_name}: {total_pts}")
+
+total_pts_pg_name = data["results"]["stats"]["categories"][0]["stats"][18]["displayName"]
+total_pts_pg = data["results"]["stats"]["categories"][0]["stats"][18]["value"]
+print(f"{total_pts_pg_name}: {total_pts_pg}")
 
 total_tds_name = data["results"]["stats"]["categories"][0]["stats"][20]["displayName"]
 total_tds = data["results"]["stats"]["categories"][0]["stats"][20]["value"]
@@ -55,7 +55,7 @@ print(f"{total_offensive_plays_name}: {total_offensive_plays}")
 
 
 
-# PASSING
+# PASSING STATS
 # data["results"]["stats"]["categories"][0]["stats"]
 # Stats encapsulate entire season unless otherwise stated: pg = per game
 print("\n\nPassing Stats:\n")
@@ -131,7 +131,7 @@ print(f"{pass_yds_pg_name}: {pass_yds_pg}")
 
 
 
-# RUSHING
+# RUSHING STATS
 # data["results"]["stats"]["categories"][1]["stats"]
 print("\n\nRushing Stats:\n")
 
