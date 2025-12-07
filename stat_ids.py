@@ -2,9 +2,22 @@ import requests
 import utils
 
 
-ids = utils.load_ids()
+def selected_stats(chosen_stat):
 
-#print(ids[15]["id"])
+    ids = utils.load_ids()
+
+    #print(ids[15]["id"])
+
+    for id in ids:
+        url = f"https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/{ids[0]["id"]}/statistics"
+        response = requests.get(url)
+        data = response.json()
+
+        total_yds_name = data["results"]["stats"]["categories"][1]["stats"][11]["displayName"]
+        total_yds = data["results"]["stats"]["categories"][1]["stats"][11]["value"]
+        #print(f"{total_yds_name}: {total_yds}")
+
+
 
 #Using Ole Miss (id = 145) as the benchmark
 url = f"https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/{ids[15]["id"]}/statistics"
