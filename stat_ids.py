@@ -1,21 +1,43 @@
 import requests
 import utils
+import list_of_teams
 
 
-def selected_stats(chosen_stat):
+def selected_stats():
 
     ids = utils.load_ids()
+    teams = list_of_teams.teams
+    
+    for team in teams:
+        url = f"https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/{team[1]}/statistics"
 
-    #print(ids[15]["id"])
-
-    for id in ids:
-        url = f"https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/{ids[0]["id"]}/statistics"
         response = requests.get(url)
         data = response.json()
 
         total_yds_name = data["results"]["stats"]["categories"][1]["stats"][11]["displayName"]
         total_yds = data["results"]["stats"]["categories"][1]["stats"][11]["value"]
-        #print(f"{total_yds_name}: {total_yds}")
+        print(f"{team[0]} {total_yds_name}: {total_yds}")
+
+print("=" * 40)
+print("TEST TEST TEST\n\n")
+
+selected_stats()
+
+print("\n\nEND TEST END TEST END TEST")
+print("=" * 40)
+
+        
+
+    #print(ids[15]["id"])
+
+    # for id in ids:
+    #     url = f"https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/{ids[0]["id"]}/statistics"
+    #     response = requests.get(url)
+    #     data = response.json()
+
+    #     total_yds_name = data["results"]["stats"]["categories"][1]["stats"][11]["displayName"]
+    #     total_yds = data["results"]["stats"]["categories"][1]["stats"][11]["value"]
+    #     #print(f"{total_yds_name}: {total_yds}")
 
 
 
