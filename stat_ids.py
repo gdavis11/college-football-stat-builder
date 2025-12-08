@@ -1,27 +1,49 @@
 import requests
 import utils
 import list_of_teams
+import list_of_stats
 
+user_input = "o4"
 
-def selected_stats():
+def print_selected_stats(user_input):  #Set parameter to user_input
 
-    ids = utils.load_ids()
-    teams = list_of_teams.teams
+    #for stat in stats:  Will have to load data from list_of_stats as a list (stats) of lists (stat)  --  Put this inside "for team in teams"?
+        #if user_input = stat[0]:
+            #selected_stat_name = stat[1]
+            #selected_stat_value = stat[2]
+            #print(f"{team[0]}: {selected_stat_value}")
+    # ^^ Will have to put this inside "for team in teams"  (without selected_stat_name)
     
+    #for stat in stats:
+        #if user_input = stat[0]:
+            #print(f"Teams Ranked by {stat[1]}:")
+
+    #ids = utils.load_ids()
+    teams = list_of_teams.teams
+    stats = list_of_stats.stats
+    
+    for stat in stats:
+        if user_input == stat[0]:
+            stat_name_url = f"https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/145/statistics"  #Ole Miss id=145 as benchmark
+            stat_name_response = requests.get(stat_name_url)
+            stat_name_data = stat_name_response.json()
+            selected_stat_name = stat_name_data["results"]["stats"]["categories"][stat[4]]["stats"][stat[6]]["displayName"]
+            print(f"Teams Ranked by {selected_stat_name}")
+
     for team in teams:
         url = f"https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/{team[1]}/statistics"
 
         response = requests.get(url)
         data = response.json()
 
-        total_yds_name = data["results"]["stats"]["categories"][1]["stats"][11]["displayName"]
-        total_yds = data["results"]["stats"]["categories"][1]["stats"][11]["value"]
-        print(f"{team[0]} {total_yds_name}: {total_yds}")
+        #selected_stat_name = data["results"]["stats"]["categories"][stat[4]]["stats"][stat[6]]["displayName"]
+        selected_stat_value = data["results"]["stats"]["categories"][stat[4]]["stats"][stat[6]]["value"]
+        print(f"{team[0]}: {selected_stat_value}")
 
 print("=" * 40)
 print("TEST TEST TEST\n\n")
 
-selected_stats()
+print_selected_stats(user_input)
 
 print("\n\nEND TEST END TEST END TEST")
 print("=" * 40)
