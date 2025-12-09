@@ -3,7 +3,7 @@ import utils
 import list_of_teams
 import list_of_stats
 
-user_input = "scor5"
+user_input = "rush5"
 
 def print_selected_stats(user_input):  #Set parameter to user_input
 
@@ -21,6 +21,8 @@ def print_selected_stats(user_input):  #Set parameter to user_input
     #ids = utils.load_ids()
     teams = list_of_teams.teams
     stats = list_of_stats.stats
+
+    teams_data = []
     
     for stat in stats:
         if user_input == stat[0]:
@@ -40,7 +42,16 @@ def print_selected_stats(user_input):  #Set parameter to user_input
             if user_input == stat[0]:
                 #selected_stat_name = data["results"]["stats"]["categories"][stat[4]]["stats"][stat[6]]["displayName"]
                 selected_stat_value = data["results"]["stats"]["categories"][stat[1]]["stats"][stat[2]]["value"]
-                print(f"{team[0]}: {selected_stat_value}")
+                #print(f"{team[0]}: {selected_stat_value}")
+                teams_data.append({
+                    "team": team[0],
+                    "value": selected_stat_value
+                })
+
+    sorted_teams = sorted(teams_data, key=lambda x: x["value"], reverse = True)
+    for rank, t in enumerate(sorted_teams, start=1):
+        print(f"{rank}. {t["team"]}: {t["value"]}")
+
 
 print("=" * 40)
 print("TEST TEST TEST\n\n")
