@@ -72,5 +72,3 @@ teams = [
     ["Wisconsin",275]
 ]
 
-
-

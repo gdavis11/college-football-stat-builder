@@ -3,7 +3,7 @@ import requests
 import list_of_teams
 import list_of_stats
 
-user_input = "ret3"
+#user_input = "pass7"
 
 def print_selected_stats(user_input):  #Set parameter to user_input
 
