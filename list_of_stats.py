@@ -1,32 +1,32 @@
 stats = [
     # GENERAL OFFENSIVE STATS
-    ["o1",0,16],  #Games played
-    ["o2",1,11],  #Total yards
-    ["o3",0,17],  #Total yards per game
-    ["o4",0,19],  #Total points
-    ["o5",0,18],  #Total points per game
-    ["o6",0,20],  #Total touchdowns
+    ["off1",0,16],  #Games played
+    ["off2",1,11],  #Total yards
+    ["off3",0,17],  #Total yards per game
+    ["off4",0,19],  #Total points
+    ["off5",0,18],  #Total points per game
+    ["off6",0,20],  #Total touchdowns
     #[],  I wanted to create a "Total Touchdowns Per Game" here
-    ["o7",1,12],  #Total offensive plays
+    ["off7",1,12],  #Total offensive plays
 
     # PASSING STATS
-    ["p1",0,0],  #Completion percentage
-    ["p2",0,1],  #Completions
-    ["p3",0,2],  #Interception percentage
-    ["p4",0,3],  #Interceptions
-    ["p5",0,4],  #Longest pass
-    ["p6",0,5],  #Net passing yards
-    ["p7",0,6],  #Net passing yards per game
-    ["p8",0,7],  #Passing attempts
-    ["p9",0,8],  #Passing touchdown percentage
-    ["p10",0,9],  #Passing touchdowns
-    ["p11",0,10],  #QB passer rating
-    ["p12",0,11],  #Total sacks
-    ["p13",0,12],  #Sack yards lost
-    ["p14",0,13],  #Yards per pass attempt
-    ["p15",0,14],  #Passing yards
-    ["p16",0,15],  #Passing fumbles lost
-    ["p17",0,21],  #Passing yards per game
+    ["pass1",0,0],  #Completion percentage
+    ["pass2",0,1],  #Completions
+    ["pass3",0,2],  #Interception percentage
+    ["pass4",0,3],  #Interceptions
+    ["pass5",0,4],  #Longest pass
+    ["pass6",0,5],  #Net passing yards
+    ["pass7",0,6],  #Net passing yards per game
+    ["pass8",0,7],  #Passing attempts
+    ["pass9",0,8],  #Passing touchdown percentage
+    ["pass10",0,9],  #Passing touchdowns
+    ["pass11",0,10],  #QB passer rating
+    ["pass12",0,11],  #Total sacks
+    ["pass13",0,12],  #Sack yards lost
+    ["pass14",0,13],  #Yards per pass attempt
+    ["pass15",0,14],  #Passing yards
+    ["pass16",0,15],  #Passing fumbles lost
+    ["pass17",0,21],  #Passing yards per game
 
     # RUSHING STATS
     ["rush1",1,0],  #Rushing attempts
@@ -104,12 +104,55 @@ stats = [
 
 
     # KICKING STATS
-    
+    ["kick1",8,0],  #Field goals made
+    ["kick2",8,1],  #Field goal attempts
+    ["kick3",8,2],  #Field goal percentage
+    ["kick4",8,3],  #Longest field goal made
+    ["kick5",8,4],  #Field goal attempts (1-19 yds)
+    ["kick6",8,5],  #Field goal attempts (20-29 yds)
+    ["kick7",8,6],  #Field goal attempts (30-39 yds)
+    ["kick8",8,7],  #Field goal attempts (40-49 yds)
+    ["kick9",8,8],  #Field goal attempts (50+ yds)
+    ["kick10",8,9],  #Extra points made
+    ["kick11",8,10],  #Extra point attempts
+    ["kick12",8,11],  #Extra point percentage
+    ["kick13",8,12],  #Field goals made (1-19 yds)
+    ["kick14",8,13],  #Field goals made (20-29 yds)
+    ["kick15",8,14],  #Field goals made (30-39 yds)
+    ["kick16",8,15],  #Field goals made (40-49 yds)
+    ["kick17",8,16],  #Field goals made (50+ yds)
+    ["kick18",8,17],  #Total kicking points
+    ["kick19",8,19],  #Touchback percentage
+    ["kick20",8,20],  #Yards per kickoff return
+    ["kick21",8,21],  #Kickoff return yards
+    ["kick22",8,22],  #Kickoff returns
+
 
     # PUNTING STATS
-
+    ["punt1",9,0],  #Punts
+    ["punt2",9,1],  #Punt yards
+    ["punt3",9,2],  #Longest punt
+    ["punt4",9,3],  #Gross average punt yards
+    ["punt5",9,4],  #Net average punt yards
+    ["punt6",9,5],  #Punts blocked
+    ["punt7",9,6],  #Punts inside 20-yard line
+    ["punt8",9,7],  #Kickoffs resulting in touchbacks---------------------
+    ["punt9",9,8],  #Fair catches-----------------------------------------
+    ["punt10",9,9],  #Punt returns
+    ["punt11",9,10],  #Punt return yards
+    ["punt12",9,11],  #Yards per punt return
 
     # SCORING STATS
+    ["scor1",10,0],  #Rushing touchdowns
+    ["scor2",10,1],  #Receiving touchdowns
+    ["scor3",10,2],  #Return touchdowns
+    ["scor4",10,3],  #Total touchdowns
+    ["scor5",10,4],  #Field goals
+    ["scor6",10,5],  #Kick extra points
+    ["scor7",10,6],  #Total 2-point conversions
+    ["scor8",10,7],  #Total points
+    ["scor9",10,8],  #Points per game
+
 
 
     # OPPONENT PASSING STATS

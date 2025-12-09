@@ -3,7 +3,7 @@ import utils
 import list_of_teams
 import list_of_stats
 
-user_input = "rec8"
+user_input = "kick10"
 
 def print_selected_stats(user_input):  #Set parameter to user_input
 
