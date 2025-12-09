@@ -147,8 +147,8 @@ stats = [
     ["scor2",10,1],  #Receiving touchdowns
     ["scor3",10,2],  #Return touchdowns
     ["scor4",10,3],  #Total touchdowns
-    ["scor5",10,4],  #Field goals
-    ["scor6",10,5],  #Kick extra points
+    ["scor5",10,4],  #Field goals made
+    ["scor6",10,5],  #Extra points made
     ["scor7",10,6],  #Total 2-point conversions
     ["scor8",10,7],  #Total points
     ["scor9",10,8],  #Points per game
