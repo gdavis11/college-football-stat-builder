@@ -1,23 +1,23 @@
 import requests
-import csv
-import utils
+#import csv
+#import utils
 #import stat_ids
 import list_of_teams
 import list_of_stats
 
 
 
-def load_team_ids():
-    teams = []
-    with open("team_ids.csv", newline="") as file:
-        reader = csv.DictReader(file)
-        for row in reader:
-            team = {
-                "team_name": row["team"],
-                "team_id": row["id"]
-            }
-            teams.append(team)
-    return teams
+# def load_team_ids():
+#     teams = []
+#     with open("team_ids.csv", newline="") as file:
+#         reader = csv.DictReader(file)
+#         for row in reader:
+#             team = {
+#                 "team_name": row["team"],
+#                 "team_id": row["id"]
+#             }
+#             teams.append(team)
+#     return teams
 
 
 def assemble_valid_stats():
@@ -82,7 +82,7 @@ def print_selected_stats(user_input):  #Set parameter to user_input
 def main():
     print("Welcome to the College Football Stat Builder!")
 
-    teams = load_team_ids()
+    #teams = load_team_ids()
     valid_stats = assemble_valid_stats()
 
     # teams = load_team_ids()
@@ -100,62 +100,91 @@ def main():
     
     while True:
         print("\n\nWhat stat type would you like to rank teams by?")
-        print("1 - General Offense")
-        print("2 - Passing")
-        print("3 - Rushing")
+        print("1 - General")
+        print("2 - Scoring")
+        print("3 - Downs")
+        print("4 - Passing")
+        print("5 - Receiving")
+        print("6 - Rushing")
+        print("7 - Defensive")
+        print("8 - Returning")
+        print("9 - Kicking")
+        print("10 - Punting")
+        print("11 - Fumbles")
         print("q - Quit")
-        stat_type_input = input("Enter your choice (1-3 or q): ").strip()
+
+        stat_type_input = input("Enter your choice (1-11 or q): ").strip()
 
         if stat_type_input == "1":
-            print("\nWhat stat would you like to rank fans by?")
-            print("off1 - Games Played")
-            print("off2 - Total Yards")
-            print("off3 - Total Yards Per Game")
-            print("off4 - Total Points")
-            print("off5 - Total Points Per Game")
-            print("off6 - Total Touchdowns")
-            print("off7 - Total Offensive Plays")
+            print("\nWhat stat would you like to rank teams by?")
+            print("gen1 - Games Played")
+            print("gen2 - Total Yards")
+            print("gen3 - Total Yards Per Game")
+            print("gen4 - Total Offensive Plays")
+            print("gen5 - Total Penalties Called Against")
+            print("gen6 - Total Penalty Yards Lost")
+            print("gen7 - Possession Time in Seconds")
+            print("gen8 - Total Takeaways")
+            print("gen9 - Total Giveaways")
+            print("gen10 - Turnover Differential")
+            print("g - Go Back")
             while True:
-                stat_input = input("Enter your choice (off1 - off7): ").strip()
+                stat_input = input("Enter your choice: ").strip()
                 if stat_input in valid_stats:
                     print_selected_stats(stat_input)
+                    break
+                elif stat_input == "g":
                     break
                 else:
                     print("Invalid input.\n")
                     continue
-                # if stat_input == "off1":
-                #     print_selected_stats(stat_input)
-                #     break
-                # elif stat_input == "off2":
-                #     print_selected_stats(stat_input)
-                    #for team in teams:
-                    #    print(f"{team["team_name"]}: {stat_ids.total_yds_name} = {stat_ids.total_yds}")
-                    #    stat_ids.selected_stats(stat_input)
-                #     break
-                # elif stat_input == "off3":
-                #     pass
-                # elif stat_input == "off4":
-                #     pass
-                # elif stat_input == "off5":
-                #     pass
-                # elif stat_input == "off6":
-                #     pass
-                # elif stat_input == "off7":
-                #     pass
-                # else:
-                #     print("Invalid input.")
-                #     return
+        
         elif stat_type_input == "2":
+            print("\nWhat stat would you like to rank teams by?")
             pass
+        
         elif stat_type_input == "3":
+            print("\nWhat stat would you like to rank teams by?")
             pass
+        
+        elif stat_type_input == "4":
+            print("\nWhat stat would you like to rank teams by?")
+            pass
+        
+        elif stat_type_input == "5":
+            print("\nWhat stat would you like to rank teams by?")
+            pass
+        
+        elif stat_type_input == "6":
+            print("\nWhat stat would you like to rank teams by?")
+            pass
+        
+        elif stat_type_input == "7":
+            print("\nWhat stat would you like to rank teams by?")
+            pass
+        
+        elif stat_type_input == "8":
+            print("\nWhat stat would you like to rank teams by?")
+            pass
+        
+        elif stat_type_input == "9":
+            print("\nWhat stat would you like to rank teams by?")
+            pass
+        
+        elif stat_type_input == "10":
+            print("\nWhat stat would you like to rank teams by?")
+            pass
+        
+        elif stat_type_input == "11":
+            print("\nWhat stat would you like to rank teams by?")
+            pass
+        
         elif stat_type_input == "q":
             break
+        
         else:
             print("Invalid input.")
-            return
-
-    pass
+            continue
 
 
 

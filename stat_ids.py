@@ -56,7 +56,7 @@ def print_selected_stats(user_input):  #Set parameter to user_input
 print("=" * 40)
 print("TEST TEST TEST\n\n")
 
-print_selected_stats(user_input)
+#print_selected_stats(user_input)
 
 print("\n\nEND TEST END TEST END TEST")
 print("=" * 40)
