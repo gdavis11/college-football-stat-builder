@@ -3,7 +3,7 @@ import utils
 import list_of_teams
 import list_of_stats
 
-user_input = "o4"
+user_input = "rec8"
 
 def print_selected_stats(user_input):  #Set parameter to user_input
 
@@ -27,7 +27,7 @@ def print_selected_stats(user_input):  #Set parameter to user_input
             stat_name_url = f"https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/145/statistics"  #Ole Miss id=145 as benchmark
             stat_name_response = requests.get(stat_name_url)
             stat_name_data = stat_name_response.json()
-            selected_stat_name = stat_name_data["results"]["stats"]["categories"][stat[4]]["stats"][stat[6]]["displayName"]
+            selected_stat_name = stat_name_data["results"]["stats"]["categories"][stat[1]]["stats"][stat[2]]["displayName"]
             print(f"Teams Ranked by {selected_stat_name}")
 
     for team in teams:
@@ -36,9 +36,11 @@ def print_selected_stats(user_input):  #Set parameter to user_input
         response = requests.get(url)
         data = response.json()
 
-        #selected_stat_name = data["results"]["stats"]["categories"][stat[4]]["stats"][stat[6]]["displayName"]
-        selected_stat_value = data["results"]["stats"]["categories"][stat[4]]["stats"][stat[6]]["value"]
-        print(f"{team[0]}: {selected_stat_value}")
+        for stat in stats:
+            if user_input == stat[0]:
+                #selected_stat_name = data["results"]["stats"]["categories"][stat[4]]["stats"][stat[6]]["displayName"]
+                selected_stat_value = data["results"]["stats"]["categories"][stat[1]]["stats"][stat[2]]["value"]
+                print(f"{team[0]}: {selected_stat_value}")
 
 print("=" * 40)
 print("TEST TEST TEST\n\n")
