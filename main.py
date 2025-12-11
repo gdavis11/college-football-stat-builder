@@ -1,23 +1,7 @@
 import requests
-#import csv
-#import utils
-#import stat_ids
 import list_of_teams
 import list_of_stats
 
-
-
-# def load_team_ids():
-#     teams = []
-#     with open("team_ids.csv", newline="") as file:
-#         reader = csv.DictReader(file)
-#         for row in reader:
-#             team = {
-#                 "team_name": row["team"],
-#                 "team_id": row["id"]
-#             }
-#             teams.append(team)
-#     return teams
 
 
 def assemble_valid_stats():
@@ -27,20 +11,8 @@ def assemble_valid_stats():
     return valid_stats
 
 
-def print_selected_stats(user_input):  #Set parameter to user_input
 
-    #for stat in stats:  Will have to load data from list_of_stats as a list (stats) of lists (stat)  --  Put this inside "for team in teams"?
-        #if user_input = stat[0]:
-            #selected_stat_name = stat[1]
-            #selected_stat_value = stat[2]
-            #print(f"{team[0]}: {selected_stat_value}")
-    # ^^ Will have to put this inside "for team in teams"  (without selected_stat_name)
-    
-    #for stat in stats:
-        #if user_input = stat[0]:
-            #print(f"Teams Ranked by {stat[1]}:")
-
-    #ids = utils.load_ids()
+def print_selected_stats(user_input):
     teams = list_of_teams.teams
     stats = list_of_stats.stats
 
@@ -62,9 +34,7 @@ def print_selected_stats(user_input):  #Set parameter to user_input
 
         for stat in stats:
             if user_input == stat[0]:
-                #selected_stat_name = data["results"]["stats"]["categories"][stat[4]]["stats"][stat[6]]["displayName"]
                 selected_stat_value = data["results"]["stats"]["categories"][stat[1]]["stats"][stat[2]]["value"]
-                #print(f"{team[0]}: {selected_stat_value}")
                 teams_data.append({
                     "team": team[0],
                     "value": selected_stat_value
@@ -82,22 +52,8 @@ def print_selected_stats(user_input):  #Set parameter to user_input
 def main():
     print("Welcome to the College Football Stat Builder!")
 
-    #teams = load_team_ids()
     valid_stats = assemble_valid_stats()
 
-    # teams = load_team_ids()
-
-    # ids = utils.load_ids()
-
-    # url = f"https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/{ids[15]["id"]}/statistics"
-
-    # response = requests.get(url)
-    # data = response.json()
-
-    #print(f"{data["results"]["stats"]["categories"][0]["stats"][5]["displayName"]}: {data["results"]["stats"]["categories"][0]["stats"][5]["value"]}")
-
-    
-    
     while True:
         print("\n\nWhat stat type would you like to rank teams by?")
         print("1 - General")
