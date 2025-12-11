@@ -12,6 +12,23 @@ def assemble_valid_stats():
 
 
 
+def display_results(stat_name, sorted_teams):
+    """Display results in a formatted way."""
+    print("\n" + "=" * 50)
+    print(f"TOP TEAMS BY: {stat_name.upper()}")
+    print("=" * 50)
+
+    for rank, t in enumerate(sorted_teams, start=1):
+        if rank <= 10:
+            print(f"  {rank:2}. {t["team"]:25} {t["value"]}")
+        elif rank == 11:
+            print(f"\n ... and {len(sorted_teams) - 10} more teams")
+            break
+
+    print("=" * 50 + "\n")
+
+
+
 def print_selected_stats(user_input):
     teams = list_of_teams.teams
     stats = list_of_stats.stats
@@ -42,8 +59,8 @@ def print_selected_stats(user_input):
                 })
 
     sorted_teams = sorted(teams_data, key=lambda x: x["value"], reverse = True)
-    for rank, t in enumerate(sorted_teams, start=1):
-        print(f"{rank}. {t["team"]}: {t["value"]}")
+
+    display_results(selected_stat_name, sorted_teams)
 
 
 
