@@ -130,9 +130,6 @@ stats = [
     ["punt5",9,4],  #Net average punt yards (after opponent returns punt)
     ["punt6",9,5],  #Punts blocked
     ["punt7",9,6],  #Punts inside 20-yard line
-    ["punt8",9,9],  #Punt returns
-    ["punt9",9,10],  #Punt return yards
-    ["punt10",9,11],  #Yards per punt return
 
     # 11 - FUMBLE STATS
     ["fum1",6,0],  #Fumbles

@@ -1,6 +1,13 @@
 import requests
 import data.list_of_teams as list_of_teams
 import data.list_of_stats as list_of_stats
+import csv
+from datetime import datetime
+import os
+
+
+
+LOWER_IS_BETTER = {'gen5', 'gen6', 'gen9', 'pass3', 'pass4', 'pass12', 'pass13', 'pass16', 'ret12', 'ret13', 'kick19', 'punt1', 'punt6', 'punt7', 'fum1', 'fum5'}
 
 
 
@@ -26,6 +33,24 @@ def display_results(stat_name, sorted_teams):
             break
 
     print("=" * 50 + "\n")
+
+
+
+def save_to_csv(stat_code, stat_name, sorted_teams):
+    """Save results to a CSV file."""
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    filename = f"output/{stat_code}_{timestamp}.csv"
+
+    os.makedirs("output", exist_ok=True)
+
+    with open(filename, "w", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["Rank", "Team", stat_name])
+        for rank, t in enumerate(sorted_teams, start=1):
+            writer.writerow([rank, t["team"], t["value"]])
+
+    print(f"Saved to {filename}")
+    return filename
 
 
 
@@ -58,9 +83,12 @@ def print_selected_stats(user_input):
                     "value": selected_stat_value
                 })
 
-    sorted_teams = sorted(teams_data, key=lambda x: x["value"], reverse = True)
+    reverse_sort = user_input not in LOWER_IS_BETTER
+    sorted_teams = sorted(teams_data, key=lambda x: x["value"], reverse=reverse_sort)
 
     display_results(selected_stat_name, sorted_teams)
+
+    save_to_csv(user_input, selected_stat_name, sorted_teams)
 
 
 
@@ -338,9 +366,6 @@ def main():
             print("punt5 - Net Average Punt Yards")
             print("punt6 - Punts Blocked")
             print("punt7 - Punts Inside 20-yd Line")
-            print("punt8 - Punt Returns")
-            print("punt9 - Punt Return Yards")
-            print("punt10 - Yards Per Punt Return")
             print("g - Go Back")
             while True:
                 stat_input = input("Enter your choice: ").strip()
