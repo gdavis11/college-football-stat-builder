@@ -12,6 +12,7 @@ LOWER_IS_BETTER = {'gen5', 'gen6', 'gen9', 'pass3', 'pass4', 'pass12', 'pass13',
 
 
 def assemble_valid_stats():
+    """Outline valid user inputs that will correspond to a statistic."""
     valid_stats = []
     for stat in list_of_stats.stats:
         valid_stats.append(stat[0])
@@ -55,6 +56,7 @@ def save_to_csv(stat_code, stat_name, sorted_teams):
 
 
 def print_selected_stats(user_input):
+    """Print ranking of teams according to user's selected stat."""
     teams = list_of_teams.teams
     stats = list_of_stats.stats
 
