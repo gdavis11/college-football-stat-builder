@@ -1,6 +1,6 @@
 import requests
-import list_of_teams
-import list_of_stats
+import data.list_of_teams as list_of_teams
+import data.list_of_stats as list_of_stats
 
 
 
@@ -368,20 +368,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-
-
-# ONE TEAM AT A TIME
-# Ask user to input name of team
-# Match name of team to ESPN's team id
-    # I could make a module that contains this data
-# Pull team stats from ESPN
-
-# ALL TEAMS RANKED AT ONCE
-# Ask user to input stat metric
-# Pull the data for that metric from each team
-    # Probably will have to use a range for this
-    # Maybe a "for team in teams:" after making the team_id module a list???
-# Rank accordingly
-
