@@ -27,6 +27,7 @@ def print_selected_stats(user_input):
             print(f"\nTeams Ranked by {selected_stat_name}")
 
     for team in teams:
+        print(f"Fetching {team[0]}...", flush=True)  # Shows current team on its own line
         url = f"https://site.web.api.espn.com/apis/site/v2/sports/football/college-football/teams/{team[1]}/statistics"
 
         response = requests.get(url)
