@@ -1,4 +1,4 @@
-# College Football Stat Builder
+# College Football Stat Tracker
 
 Generate comprehensive team rankings based on user-specified criteria to decide which Power 4 college football teams deserve a spot in the playoffs.
 
