@@ -98,6 +98,7 @@ def print_selected_stats(user_input):
 
 
 def main():
+    """Main function that generates the user interface."""
     print("Welcome to the College Football Stat Builder!")
 
     valid_stats = assemble_valid_stats()
