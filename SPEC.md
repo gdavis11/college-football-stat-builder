@@ -27,9 +27,9 @@ I want to properly download data from ESPN, store it as a CSV, and draw from thi
 
 ### Success Criteria
 
-- [ ] Feature 1 works correctly
-- [ ] Feature 2 works correctly
+- [*] Feature 1 works correctly
+- [*] Feature 2 works correctly
 - [ ] Feature 3 works correctly
 - [ ] Feature 4 works correctly
-- [ ] Code is clean and well-organized
-- [ ] README is complete and professional
+- [*] Code is clean and well-organized
+- [*] README is complete and professional
