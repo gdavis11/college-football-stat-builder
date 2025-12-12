@@ -20,8 +20,9 @@ With the College Football Playoffs on the horizon, there is much discussion over
 ## Usage
 
 1. Run `python main.py`
-2. Follow on-screen instructions to build your own statistics
-3. Determine which teams belong in the playoffs!
+2. Follow on-screen instructions to select desired statistical metrics to track
+3. Generate team rankings based on your selected metrics
+4. Determine which teams belong in the playoffs!
 
 ## Credits
 
